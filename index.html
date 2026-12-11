@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Список для чтения</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app-container">
+    <header class="header">
+      <h1>📚 Мой список для чтения</h1>
+    </header>
+
+    <form id="book-form" class="add-form">
+      <input type="text" id="book-input" placeholder="Название книги..." autocomplete="off">
+      <button type="submit" class="btn primary">Добавить</button>
+    </form>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">Все</button>
+      <button class="filter-btn" data-filter="unread">К прочтению</button>
+      <button class="filter-btn" data-filter="read">Прочитано</button>
+    </div>
+
+    <div id="message" class="message hidden"></div>
+
+    <ul id="book-list" class="book-list">
+      <!-- Сюда JS будет вставлять элементы <li> -->
+    </ul>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
